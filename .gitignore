@@ -1,0 +1,47 @@
+# Build outputs
+build/
+dist/
+out/
+target/
+
+# Dependencies
+node_modules/
+venv/
+.env
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+logs/
+*.log
+
+# Temporary files
+.pids
+*.tmp
+*.cache
+
+# Secrets
+.env.local
+deployed_addresses.json
+*.pem
+*.key
+private_keys.txt
+
+# Circuit build artifacts
+*.r1cs
+*.wasm
+*.zkey
+*.vkey.json
+*.sym
+powersOfTau*.ptau
+
+# Test data
+test-data/

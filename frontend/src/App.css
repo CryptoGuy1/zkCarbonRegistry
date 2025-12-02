@@ -1,0 +1,21 @@
+/* App-specific styles */
+.App {
+  text-align: center;
+}
+
+/* Custom utilities */
+.gradient-bg {
+  background: linear-gradient(135deg, #10b981 0%, #059669 100%);
+}
+
+.card {
+  @apply bg-white rounded-lg shadow-md p-6;
+}
+
+.btn-primary {
+  @apply px-4 py-2 bg-green-600 text-white rounded-md hover:bg-green-700 transition;
+}
+
+.btn-secondary {
+  @apply px-4 py-2 bg-gray-200 text-gray-800 rounded-md hover:bg-gray-300 transition;
+}
